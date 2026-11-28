@@ -91,7 +91,7 @@ def evaluate_agent(agent, episodes):
 def run_experiments():
     training_episodes = 5000
     evaluation_episodes = 1000
-    seeds = [42, 123, 456]
+    seeds = [42, 123, 456, 789, 101112, 131415]
 
     results = []
     learning_results = []
